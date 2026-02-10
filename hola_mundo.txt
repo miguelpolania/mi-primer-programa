@@ -1,0 +1,5 @@
+Hola mundo
+
+Este es mi primer repositorio en GitHub.
+Actualmente me encuentro aprendiendo programación
+en el Tecnólogo en Análisis y Desarrollo de Software.
